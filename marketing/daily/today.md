@@ -1,6 +1,6 @@
-☀️ AZMIN daily brief · Sun 29 Nov
+☀️ AZMIN daily brief · Mon 30 Nov
 
-📊 Followers 3 (+0) · following 19 (+0) · posts 1 (+0)
+📊 Followers 3 (+0) · following 20 (+1) · posts 1 (+0)
 🎬 Latest reel (Sat 28 Nov 15:34): 7 views · reach 7 · avg watch 4.1 s · skip 85.7% · shares 0
 
 📅 Today:
@@ -9,8 +9,8 @@
 🔜 Next 3 days:
 • nothing queued yet: ask Claude Code "write the next reel"
 
-💬 Engagement group today: Business + local
-   dubaisme, gulfbusiness, fuzecafedubai, guapasalon.dubai, dreamize_, growith_agency, picazi.ae
+💬 Engagement group today: Property (reach)
+   emaardubai, sobharealty, nakheelofficial, dreamize_, growith_agency, picazi.ae
 
 ✅ Your to-do (about 25 min):
 1. Chrome → Claude extension → type: azmin-daily (it prepares comments, replies and follows)
