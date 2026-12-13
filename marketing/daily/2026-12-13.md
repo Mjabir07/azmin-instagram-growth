@@ -1,6 +1,6 @@
 ☀️ AZMIN daily brief · Sun 13 Dec
 
-📊 Followers 4 (+0) · following 20 (+0) · posts 0 (+0)
+📊 Followers 5 (+1) · following 21 (+1) · posts 0 (+0)
 🎬 Latest reel (Sat 28 Nov 15:34): 7 views · reach 7 · avg watch 3.8 s · skip 85.7% · shares 0
 
 📅 Today:
